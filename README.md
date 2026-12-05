@@ -3,12 +3,9 @@
 <img src="assets/banner.svg" alt="Sorena Paydar — Senior Software Engineer @ Digikala" width="100%" />
 
 <br/>
-<br/>
 
-<!-- Animated terminal intro (hand-crafted SVG, no external services) -->
-<img src="assets/terminal.svg" alt="Terminal session: Sorena, Senior Software Engineer at Digikala — Go, Rust, PHP, Python, TypeScript" width="840" />
+<img src="assets/stack.svg" alt="Stack: Go · Rust · PHP · Python · TypeScript · MySQL · Redis · Docker" width="900" />
 
-<br/>
 <br/>
 
 <img src="assets/divider.svg" alt="" width="900" />

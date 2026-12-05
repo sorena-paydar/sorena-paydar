@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="52" viewBox="0 0 900 52" role="img" aria-label="Stack: Go, Rust, PHP, Python, TypeScript, MySQL, Redis, Docker">
+  <g font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" text-anchor="middle">
+    <text x="450" y="32">
+      <tspan fill="#3d4463">[ </tspan>
+      <tspan fill="#00f0ff">GO</tspan><tspan fill="#3d4463"> · </tspan>
+      <tspan fill="#fcee0a">RUST</tspan><tspan fill="#3d4463"> · </tspan>
+      <tspan fill="#b55cff">PHP</tspan><tspan fill="#3d4463"> · </tspan>
+      <tspan fill="#00f0ff">PYTHON</tspan><tspan fill="#3d4463"> · </tspan>
+      <tspan fill="#ff2a6d">TYPESCRIPT</tspan><tspan fill="#3d4463"> · </tspan>
+      <tspan fill="#8b93a7">MYSQL</tspan><tspan fill="#3d4463"> · </tspan>
+      <tspan fill="#8b93a7">REDIS</tspan><tspan fill="#3d4463"> · </tspan>
+      <tspan fill="#8b93a7">DOCKER</tspan>
+      <tspan fill="#3d4463"> ]</tspan>
+    </text>
+  </g>
+</svg>
