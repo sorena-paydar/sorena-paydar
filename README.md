@@ -11,7 +11,9 @@
 <br/>
 <br/>
 
-## 🚀 Featured Projects
+<img src="assets/divider.svg" alt="" width="900" />
+
+## ⚡ FEATURED PROJECTS
 
 <a href="https://github.com/sorena-paydar/Velox">
   <img src="assets/pin-velox.svg" alt="Velox — multi-threaded, Redis-compatible key-value store in Rust" />
@@ -36,9 +38,13 @@ brew install sorena-paydar/tap/tasq
 
 <br/>
 
+<img src="assets/divider.svg" alt="" width="900" />
+
+<br/>
+
 <!-- Languages & coding hours (generated daily by .github/workflows/summary-cards.yml) -->
-<img height="180" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repo" />
-<img height="180" src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by hour of day" />
+<img height="180" src="profile-summary-card-output/2077/1-repos-per-language.svg" alt="Top languages by repo" />
+<img height="180" src="profile-summary-card-output/2077/4-productive-time.svg" alt="Commits by hour of day" />
 
 <br/>
 <br/>
@@ -58,6 +64,6 @@ brew install sorena-paydar/tap/tasq
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 -->
 
-<sub>⭐ If one of my projects helps you, a star makes my day.</sub>
+<sub>⭐ If one of my projects helps you, jack in and leave a star.</sub>
 
 </div>

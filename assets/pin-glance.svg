@@ -1,11 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120" fill="none" role="img" aria-label="Glance repository">
-  <rect x="0.5" y="0.5" width="419" height="119" rx="10" fill="#1a1b26" fill-opacity="0.35" stroke="#3b4261"/>
-  <g transform="translate(20,18)">
-    <path fill="#7aa2f7" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M13 1 H407 L419 13 V107 L407 119 H13 L1 107 V13 Z" fill="#0d0d15"/>
+  <path d="M13 1 H407 L419 13 V107 L407 119 H13 L1 107 V13 Z" stroke="#b55cff" stroke-width="1.5" filter="url(#glow)">
+    <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3s" begin="2.1s" repeatCount="indefinite"/>
+  </path>
+  <g font-family="Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="20" y="34" font-size="12" fill="#00f0ff">[04]</text>
+    <text x="62" y="34" font-size="16" font-weight="700" letter-spacing="2" fill="#b55cff">GLANCE</text>
+    <text x="20" y="62" font-size="12.5" fill="#8b93a7">Your cursor follows your eyes across multiple</text>
+    <text x="20" y="80" font-size="12.5" fill="#8b93a7">monitors, using just a webcam</text>
+    <text x="20" y="104" font-size="11" fill="#fcee0a">▰ PYTHON</text>
+    <text x="400" y="104" text-anchor="end" font-size="11" fill="#3d4463">//EYE_TRACKING</text>
   </g>
-  <text x="44" y="32" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="16" font-weight="600" fill="#7aa2f7">Glance</text>
-  <text x="20" y="62" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">Your cursor follows your eyes across multiple monitors,</text>
-  <text x="20" y="80" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">using just a webcam</text>
-  <circle cx="26" cy="100" r="5.5" fill="#3572A5"/>
-  <text x="38" y="104.5" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">Python</text>
 </svg>

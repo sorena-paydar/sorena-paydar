@@ -1,39 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Sorena Paydar — Senior Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Sorena Paydar — Senior Software Engineer">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1a1b26">
-        <animate attributeName="stop-color" values="#1a1b26;#24283b;#1a1b26" dur="10s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#24283b">
-        <animate attributeName="stop-color" values="#24283b;#1a1b26;#24283b" dur="10s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7aa2f7">
-        <animate attributeName="stop-color" values="#7aa2f7;#bb9af7;#7dcfff;#7aa2f7" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#bb9af7">
-        <animate attributeName="stop-color" values="#bb9af7;#7dcfff;#7aa2f7;#bb9af7" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#7dcfff">
-        <animate attributeName="stop-color" values="#7dcfff;#7aa2f7;#bb9af7;#7dcfff" dur="8s" repeatCount="indefinite"/>
-      </stop>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#ffffff" fill-opacity="0.025"/>
+    </pattern>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#ff2a6d"/>
+      <stop offset="100%" stop-color="#fcee0a"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="240" rx="16" fill="url(#bg)"/>
-  <!-- animated waves -->
-  <path fill="#7aa2f7" fill-opacity="0.08" d="M0 170 C 200 130, 400 210, 600 175 S 1000 130, 1200 170 V 240 H 0 Z">
-    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="
-      M0 170 C 200 130, 400 210, 600 175 S 1000 130, 1200 170 V 240 H 0 Z;
-      M0 180 C 200 215, 400 135, 600 180 S 1000 220, 1200 165 V 240 H 0 Z;
-      M0 170 C 200 130, 400 210, 600 175 S 1000 130, 1200 170 V 240 H 0 Z"/>
-  </path>
-  <path fill="#bb9af7" fill-opacity="0.10" d="M0 195 C 250 160, 450 225, 700 195 S 1050 160, 1200 195 V 240 H 0 Z">
-    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
-      M0 195 C 250 160, 450 225, 700 195 S 1050 160, 1200 195 V 240 H 0 Z;
-      M0 200 C 250 230, 450 165, 700 205 S 1050 230, 1200 190 V 240 H 0 Z;
-      M0 195 C 250 160, 450 225, 700 195 S 1050 160, 1200 195 V 240 H 0 Z"/>
-  </path>
-  <text x="600" y="105" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="46" font-weight="700" fill="url(#accent)">Sorena Paydar</text>
-  <text x="600" y="145" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="18" fill="#a9b1d6">Senior Software Engineer @ Digikala · systems programming &amp; developer tooling</text>
+
+  <rect width="1200" height="260" rx="14" fill="#0a0a12"/>
+  <rect width="1200" height="260" rx="14" fill="url(#scan)"/>
+
+  <!-- perspective grid floor -->
+  <g stroke="#711c91" stroke-opacity="0.35" stroke-width="1">
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="226" x2="1200" y2="226"/>
+    <line x1="0" y1="246" x2="1200" y2="246"/>
+    <line x1="600" y1="200" x2="600" y2="260"/>
+    <line x1="600" y1="200" x2="380" y2="260"/>
+    <line x1="600" y1="200" x2="160" y2="260"/>
+    <line x1="600" y1="200" x2="-100" y2="260"/>
+    <line x1="600" y1="200" x2="820" y2="260"/>
+    <line x1="600" y1="200" x2="1040" y2="260"/>
+    <line x1="600" y1="200" x2="1300" y2="260"/>
+  </g>
+
+  <!-- top/bottom neon edges -->
+  <rect x="40" y="18" width="220" height="2" fill="url(#edge)"/>
+  <rect x="940" y="240" width="220" height="2" fill="url(#edge)"/>
+
+  <!-- corner brackets -->
+  <path d="M28 44 v-18 h18" fill="none" stroke="#ff2a6d" stroke-width="2"/>
+  <path d="M1172 216 v18 h-18" fill="none" stroke="#00f0ff" stroke-width="2"/>
+
+  <g font-family="Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">
+    <!-- glitch ghost layers -->
+    <text x="600" y="118" font-size="52" font-weight="700" letter-spacing="6" fill="#00f0ff" opacity="0.8">SORENA PAYDAR
+      <animateTransform attributeName="transform" type="translate" calcMode="discrete" dur="3.1s" repeatCount="indefinite"
+        values="3 0; 3 0; -4 2; 3 0; 3 0; 5 -2; 3 0; 3 0"/>
+    </text>
+    <text x="600" y="118" font-size="52" font-weight="700" letter-spacing="6" fill="#ff2a6d" opacity="0.8">SORENA PAYDAR
+      <animateTransform attributeName="transform" type="translate" calcMode="discrete" dur="2.7s" repeatCount="indefinite"
+        values="-3 0; -3 0; 4 -2; -3 0; -5 2; -3 0; -3 0"/>
+    </text>
+    <!-- main title -->
+    <text x="600" y="118" font-size="52" font-weight="700" letter-spacing="6" fill="#eaeaf2">SORENA PAYDAR
+      <animate attributeName="opacity" calcMode="discrete" dur="4.3s" repeatCount="indefinite"
+        values="1;1;1;0.6;1;1;0.85;1;1"/>
+    </text>
+
+    <text x="600" y="156" font-size="17" letter-spacing="4" fill="#fcee0a">« SENIOR SOFTWARE ENGINEER / DIGIKALA »</text>
+    <text x="600" y="186" font-size="13" letter-spacing="2" fill="#8b93a7">systems programming · developer tooling · terminal-native</text>
+  </g>
+
+  <!-- blinking status -->
+  <g font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">
+    <text x="52" y="56" fill="#00f0ff">[ SYS.ONLINE ]<animate attributeName="opacity" values="1;1;0.2;1" dur="2s" repeatCount="indefinite"/></text>
+    <text x="1148" y="212" text-anchor="end" fill="#ff2a6d">NET_RUNNER v5.0</text>
+  </g>
 </svg>
