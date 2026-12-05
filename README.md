@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Sorena Paydar — Software Engineer @ Digikala" width="100%" />
+<img src="assets/banner.svg" alt="Sorena Paydar — Senior Software Engineer @ Digikala" width="100%" />
 
 <br/>
 <br/>
 
 <!-- Animated terminal intro (hand-crafted SVG, no external services) -->
-<img src="assets/terminal.svg" alt="Terminal session: Sorena, Software Engineer at Digikala — Go, Rust, PHP, Python, TypeScript" width="840" />
+<img src="assets/terminal.svg" alt="Terminal session: Sorena, Senior Software Engineer at Digikala — Go, Rust, PHP, Python, TypeScript" width="840" />
 
 <br/>
 <br/>
