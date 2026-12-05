@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Sorena Paydar — Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b26">
+        <animate attributeName="stop-color" values="#1a1b26;#24283b;#1a1b26" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#24283b">
+        <animate attributeName="stop-color" values="#24283b;#1a1b26;#24283b" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7">
+        <animate attributeName="stop-color" values="#7aa2f7;#bb9af7;#7dcfff;#7aa2f7" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#bb9af7">
+        <animate attributeName="stop-color" values="#bb9af7;#7dcfff;#7aa2f7;#bb9af7" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#7dcfff">
+        <animate attributeName="stop-color" values="#7dcfff;#7aa2f7;#bb9af7;#7dcfff" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+  <!-- animated waves -->
+  <path fill="#7aa2f7" fill-opacity="0.08" d="M0 170 C 200 130, 400 210, 600 175 S 1000 130, 1200 170 V 240 H 0 Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="
+      M0 170 C 200 130, 400 210, 600 175 S 1000 130, 1200 170 V 240 H 0 Z;
+      M0 180 C 200 215, 400 135, 600 180 S 1000 220, 1200 165 V 240 H 0 Z;
+      M0 170 C 200 130, 400 210, 600 175 S 1000 130, 1200 170 V 240 H 0 Z"/>
+  </path>
+  <path fill="#bb9af7" fill-opacity="0.10" d="M0 195 C 250 160, 450 225, 700 195 S 1050 160, 1200 195 V 240 H 0 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+      M0 195 C 250 160, 450 225, 700 195 S 1050 160, 1200 195 V 240 H 0 Z;
+      M0 200 C 250 230, 450 165, 700 205 S 1050 230, 1200 190 V 240 H 0 Z;
+      M0 195 C 250 160, 450 225, 700 195 S 1050 160, 1200 195 V 240 H 0 Z"/>
+  </path>
+  <text x="600" y="105" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="46" font-weight="700" fill="url(#accent)">Sorena Paydar</text>
+  <text x="600" y="145" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="18" fill="#a9b1d6">Software Engineer @ Digikala · systems programming &amp; developer tooling</text>
+</svg>

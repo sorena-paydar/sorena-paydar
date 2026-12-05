@@ -1,37 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sorena+%F0%9F%91%8B;Software+Engineer+%40+Digikala;Go+%C2%B7+Rust+%C2%B7+Python+%C2%B7+TypeScript;I+build+things+for+the+terminal" alt="Typing animation" />
-
-<br/>
-
-Backend engineer at [Digikala](https://www.digikala.com) — Iran's largest e-commerce platform.
-<br/>
-I like systems programming, developer tooling, and a well-crafted CLI.
-
-<br/>
-
-<!-- Tech stack -->
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/Rust-1a1b26?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="assets/banner.svg" alt="Sorena Paydar — Software Engineer @ Digikala" width="100%" />
 
 <br/>
 <br/>
 
-<!-- Stats (generated daily by .github/workflows/summary-cards.yml) -->
-<img height="180" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-<img height="180" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=sorena-paydar&theme=tokyonight&hide_border=true&background=00000000" alt="Contribution streak" />
+<!-- Animated terminal intro (hand-crafted SVG, no external services) -->
+<img src="assets/terminal.svg" alt="Terminal session: Sorena, Software Engineer at Digikala — Go, Rust, PHP, Python, TypeScript" width="840" />
 
 <br/>
 <br/>
@@ -51,6 +26,19 @@ I like systems programming, developer tooling, and a well-crafted CLI.
 <a href="https://github.com/sorena-paydar/Glance">
   <img src="assets/pin-glance.svg" alt="Glance — eye-tracking cursor control with a webcam" />
 </a>
+
+<br/>
+
+```bash
+# my CLI tools, one command away
+brew install sorena-paydar/tap/tasq
+```
+
+<br/>
+
+<!-- Languages & coding hours (generated daily by .github/workflows/summary-cards.yml) -->
+<img height="180" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repo" />
+<img height="180" src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by hour of day" />
 
 <br/>
 <br/>
