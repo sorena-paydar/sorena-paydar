@@ -25,9 +25,9 @@ I like systems programming, developer tooling, and a well-crafted CLI.
 <br/>
 <br/>
 
-<!-- Stats -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sorena-paydar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorena-paydar&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&langs_count=8&hide=html,css,jupyter%20notebook" alt="Top languages" />
+<!-- Stats (generated daily by .github/workflows/summary-cards.yml) -->
+<img height="180" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<img height="180" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages" />
 
 <br/>
 
@@ -39,17 +39,17 @@ I like systems programming, developer tooling, and a well-crafted CLI.
 ## 🚀 Featured Projects
 
 <a href="https://github.com/sorena-paydar/Velox">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sorena-paydar&repo=Velox&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Velox" />
+  <img src="assets/pin-velox.svg" alt="Velox — multi-threaded, Redis-compatible key-value store in Rust" />
 </a>
 <a href="https://github.com/sorena-paydar/tasq">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sorena-paydar&repo=tasq&theme=tokyonight&hide_border=true&bg_color=00000000" alt="tasq" />
+  <img src="assets/pin-tasq.svg" alt="tasq — terminal todo app built with Go and Bubble Tea" />
 </a>
 <br/>
 <a href="https://github.com/sorena-paydar/cs16-macos-rust">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sorena-paydar&repo=cs16-macos-rust&theme=tokyonight&hide_border=true&bg_color=00000000" alt="cs16-macos-rust" />
+  <img src="assets/pin-cs16.svg" alt="cs16-macos-rust — Counter-Strike 1.6 native on Apple Silicon" />
 </a>
 <a href="https://github.com/sorena-paydar/Glance">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sorena-paydar&repo=Glance&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Glance" />
+  <img src="assets/pin-glance.svg" alt="Glance — eye-tracking cursor control with a webcam" />
 </a>
 
 <br/>
