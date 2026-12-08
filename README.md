@@ -19,8 +19,8 @@
   <img src="assets/pin-tasq.svg" alt="tasq — terminal todo app built with Go and Bubble Tea" />
 </a>
 <br/>
-<a href="https://github.com/sorena-paydar/cs16-macos-rust">
-  <img src="assets/pin-cs16.svg" alt="cs16-macos-rust — Counter-Strike 1.6 native on Apple Silicon" />
+<a href="https://github.com/sorena-paydar/cs16-native">
+  <img src="assets/pin-cs16.svg" alt="cs16-native — Counter-Strike 1.6 native on Apple Silicon" />
 </a>
 <a href="https://github.com/sorena-paydar/Glance">
   <img src="assets/pin-glance.svg" alt="Glance — eye-tracking cursor control with a webcam" />
